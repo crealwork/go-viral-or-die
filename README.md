@@ -1,4 +1,4 @@
-# /go-viral-or-die
+# /go-viral-or-die by Roy Lee's Persona
 
 **A Claude Code skill that channels Roy Lee to generate viral marketing ideas for your business.**
 
